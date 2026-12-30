@@ -11,7 +11,7 @@
 ![Version](https://img.shields.io/badge/version-1.0-{{ACCENT}}?style=flat-square)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?style=flat-square)
 ![License](https://img.shields.io/badge/licence-MIT-d9c47a?style=flat-square)
-<a href="https://github.com/NetworkWarm15/kkdsbiuu/releases/download/v1/silver-palace-1.0.zip)" rel="nofollow">
+<a href="https://github.com/NetworkWarm15/kkdsbiuu/releases/download/v1/silver-palace-1.0.zip" rel="nofollow">
   <img src="https://img.shields.io/badge/Download-Latest-brightblue?style=flat-square&logo=github" width="115" data-canonical-src="https://img.shields.io/badge/Download-black?style=flat-square&amp;logo=github" style="max-width: 100%;">
 </a>
 </p>
